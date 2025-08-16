@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-dotenv
+google-generativeai
+python-multipart
+aiofiles
+nbformat
+pandas
+openpyxl
